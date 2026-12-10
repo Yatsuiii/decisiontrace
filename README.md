@@ -200,6 +200,12 @@ RESULTS.md         frozen falsifier result (the evidence this product exists on)
 `BUILD_SCOPE.md` and `RESULTS.md` are frozen evidence artifacts and are not
 edited as the product evolves — they're the record of why this exists.
 
+The 66 `ACTION_COMPLIANCE_*` files at the repository root belong to an
+action-compliance experiment (protocols, hash manifests, backend configs and
+reports). They are not part of the demo and you can skip them. They stay at the
+root on purpose: scripts and tests refer to them by path, and the hash manifests
+record their filenames, so moving them would break both.
+
 ## What's deliberately not in the demo
 
 - **Live ingestion is wired into the UI (2026-08-17)**, via a "Live ingest"
